@@ -1,0 +1,19 @@
+.env
+*.env
+node_modules/
+vendor/
+storage/logs/
+storage/framework/
+public/storage/
+dist/
+build/
+*.log
+# OS / editor files
+.DS_Store
+**/.DS_Store
+.idea/
+
+# OAuth / keys
+storage/oauth-private.key
+storage/oauth-public.key
+public/public/assets/admin/js/theme.min.js
